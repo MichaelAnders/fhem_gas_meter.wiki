@@ -25,6 +25,9 @@ Good practice I found so far was:
 Here is a result:
 ![fhem gas meter](https://www.call-home.ch/fhem_gas_meter.png)
 
+Here is the picture used for converting to text (after "get_gas" was executed with successful OCR):
+![photo](https://www.call-home.ch/photo_for_analysis.jpg)
+
 Steps required:
 - install the required software mentioned above
 - download / clone the project
